@@ -6,7 +6,6 @@ import { drizzle } from "drizzle-orm/pglite";
 config();
 
 const pgliteClient = new PGlite("./db/data");
-
 const db = drizzle(pgliteClient);
 
 migrate(db, { migrationsFolder: "db" });
